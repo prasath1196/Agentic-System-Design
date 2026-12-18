@@ -18,3 +18,4 @@ Success:  day-1 ready 69% → 95% · hours per hire ↓ ·
 ## Files
 - `onboarding workflow v1.drawio`: first attempt (about 30 min)
 - `onboarding workflow v2.drawio`: revised: one straight workflow column, colour per actor (code grey, agent orange, person yellow, systems purple), background-check gate, staged Okta accounts with SCIM provisioning, vendor-reply agent, platform band and success metrics
+- `onboarding workflow v3.drawio`: adds parallelism and timers: after the Workday step the run forks into a device track and an access track (background check → wait until 3 days before → Okta), each with durable timers (⏱) and dashed timeout paths, then joins before the day-1 readiness check
