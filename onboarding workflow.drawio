@@ -1,0 +1,330 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="rSJzSaagpcoqIHT93-YT">
+    <mxGraphModel dx="1720" dy="1911" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-17" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-1" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-430" y="95" />
+              <mxPoint x="-435" y="95" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-18" connectable="0" parent="rGUpw33DmbR5lrt9bcxO-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Webhook" vertex="1">
+          <mxGeometry relative="1" x="-0.0933" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#432D57;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#76608a;" value="Greenhouse" vertex="1">
+          <mxGeometry height="60" width="120" x="-500" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-19" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-3" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;flowAnimation=1;" target="rGUpw33DmbR5lrt9bcxO-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-29" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-3" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-56" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-3" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-57">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-435" y="195" />
+              <mxPoint x="-320" y="195" />
+            </Array>
+            <mxPoint x="-270" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-59" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-3" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-300" y="150" />
+              <mxPoint x="-300" y="484" />
+              <mxPoint x="-346" y="484" />
+              <mxPoint x="-346" y="610" />
+              <mxPoint x="-340" y="610" />
+            </Array>
+            <mxPoint x="-340" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#314354;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#647687;" value="Code: Make an API call to Workday to create a pre-hire record. Check if already there, if it is there change status" vertex="1">
+          <mxGeometry height="60" width="210" x="-540" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-640" y="870" as="sourcePoint" />
+            <mxPoint x="-640" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-200" y="860" as="sourcePoint" />
+            <mxPoint x="-200" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="HRIS" vertex="1">
+          <mxGeometry height="60" width="120" x="-180" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#432D57;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#76608a;" value="Device Policy Wiki" vertex="1">
+          <mxGeometry height="60" width="120" x="-180" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#432D57;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#76608a;" value="Expense Tool" vertex="1">
+          <mxGeometry height="60" width="120" x="-180" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-14" parent="1" style="text;whiteSpace=wrap;fontSize=16;fontColor=#000000;fillColor=#e3c800;strokeColor=#B09500;" value="Case:     offer (Greenhouse) → Workday → laptop + accounts → day 1&#xa;Volume:   ~150 hires/mo&#xa;Who:      HR coord, hiring mgr, IT mgr (approves), HR confirms day 1&#xa;Broken:   31% not ready day 1 (no laptop / no access)&#xa;Rules:    laptop ≥10d before start · accounts 3d before ·&#xa;          access only after bg check · rehire = reactivate&#xa;Systems:  Greenhouse, Workday (truth), Okta, vendor (email only)&#xa;Never:    access before bg check · duplicate rehire account ·&#xa;          personal data exposed&#xa;Success:  day-1 ready 69% → 95% · hours per hire ↓ ·&#xa;          0 early access · 0 duplicate accounts" vertex="1">
+          <mxGeometry height="260" width="470" x="-700" y="-260" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#432D57;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#76608a;" value="Workday" vertex="1">
+          <mxGeometry height="60" width="120" x="-180" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-30" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-20" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-26" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-680" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-31" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-20" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-21" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-605" y="240" />
+              <mxPoint x="-605" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-38" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-20" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-314" y="240" />
+              <mxPoint x="-314" y="300" />
+            </Array>
+            <mxPoint x="-435" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#314354;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#647687;" value="Code: Notify Onboarding start to stakeholders" vertex="1">
+          <mxGeometry height="60" width="210" x="-540" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="HR Co-ordinator" vertex="1">
+          <mxGeometry height="60" width="120" x="-790" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Hiring manager" vertex="1">
+          <mxGeometry height="60" width="120" x="-790" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-35" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="Assuming HR and&amp;nbsp; details are linked in greenhouse for the role" vertex="1">
+          <mxGeometry height="110" width="120" x="-330" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-36" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="Can be email or /and slack" vertex="1">
+          <mxGeometry height="110" width="120" x="-670" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="IT Manager" vertex="1">
+          <mxGeometry height="60" width="120" x="-790" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-40" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-39" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-255" y="330" />
+              <mxPoint x="-255" y="340" />
+            </Array>
+            <mxPoint x="-310" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-42" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-39" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-41" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-412" y="450" />
+              <mxPoint x="-425" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-46" connectable="0" parent="rGUpw33DmbR5lrt9bcxO-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.563" y="-1" as="geometry">
+            <mxPoint x="1" y="79" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#B20000;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#e51400;" value="Agent: Query the Device Policy wiki to find if the device mapping is available" vertex="1">
+          <mxGeometry height="60" width="210" x="-540" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-52" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-41" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-51">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-371" y="570" />
+              <mxPoint x="-371" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-53" connectable="0" parent="rGUpw33DmbR5lrt9bcxO-52" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Launch a service reuqest ticket" vertex="1">
+          <mxGeometry relative="1" x="-0.3079" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-65" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-41" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-518" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#314354;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#647687;" value="Code: Construct a IT service ticket and poll/ subscribe to webhook on status. Escalate" vertex="1">
+          <mxGeometry height="60" width="210" x="-623" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-47" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-43" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-620" y="285" />
+              <mxPoint x="-680" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#B09500;strokeWidth=1;fontSize=13;fontColor=#000000;fillColor=#e3c800;" value="Agent +Code: Construct and approval request form, and prefill the form based on human data. Record drift when response arrive. Trigger reminder loops until done&amp;nbsp;" vertex="1">
+          <mxGeometry height="100" width="180" x="-630" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-44" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-39" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-43">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-435" y="375" />
+              <mxPoint x="-460" y="375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-45" connectable="0" parent="rGUpw33DmbR5lrt9bcxO-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.0915" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-48" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-43" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-41">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-540" y="520" />
+              <mxPoint x="-541" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#432D57;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#76608a;" value="IT Ticketing System" vertex="1">
+          <mxGeometry height="60" width="120" x="-180" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#314354;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#647687;" value="Vendor" vertex="1">
+          <mxGeometry height="60" width="120" x="-180" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#432D57;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#76608a;" value="Okta" vertex="1">
+          <mxGeometry height="60" width="120" x="-180" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-58" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-37">
+          <mxGeometry relative="1" x="-0.0048" as="geometry">
+            <Array as="points">
+              <mxPoint x="-270" y="506" />
+              <mxPoint x="-730" y="506" />
+            </Array>
+            <mxPoint x="-270" y="560" as="sourcePoint" />
+            <mxPoint x="-699.9999999999997" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-78" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-57" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-66" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-280" y="624" />
+              <mxPoint x="-425" y="624" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="If date of joining is in &amp;lt;=10 days and no approval for device esalate to IT manager" vertex="1">
+          <mxGeometry height="60" width="120" x="-330" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-62" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-61" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-64" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-61" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-79" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-61" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-80">
+          <mxGeometry relative="1" x="0.1977" as="geometry">
+            <Array as="points">
+              <mxPoint x="-335" y="801" />
+              <mxPoint x="-431" y="801" />
+              <mxPoint x="-431" y="960" />
+              <mxPoint x="-436" y="960" />
+            </Array>
+            <mxPoint x="-340" y="1020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="If it&#39;s less than 3 days, background check complete, create an okta account and invite candidate" vertex="1">
+          <mxGeometry height="100" width="130" x="-400" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Candidtate" vertex="1">
+          <mxGeometry height="60" width="120" x="-810" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-67" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-66" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-54">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-296" y="730" />
+              <mxPoint x="-296" y="770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-70" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-66" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-72">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-518" y="784" />
+              <mxPoint x="-517" y="784" />
+            </Array>
+            <mxPoint x="-590" y="802" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-71" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-66" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-74">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-518" y="776" />
+              <mxPoint x="-403" y="776" />
+            </Array>
+            <mxPoint x="-340" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#B09500;strokeWidth=1;fontSize=13;fontColor=#000000;fillColor=#e3c800;" value="Agent + Code: Draft an email to the vendor for shipping and poll/ subscribe to webhook for response" vertex="1">
+          <mxGeometry height="60" width="210" x="-623" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-76" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-72" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=async;endFill=0;" target="rGUpw33DmbR5lrt9bcxO-80">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-536" y="960" />
+              <mxPoint x="-493" y="960" />
+            </Array>
+            <mxPoint x="-470" y="1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#B09500;strokeWidth=1;fontSize=13;fontColor=#000000;fillColor=#e3c800;" value="Agent + Code: No response of shipment within SLA. Escalate" vertex="1">
+          <mxGeometry height="70" width="173" x="-623" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-73" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-72" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-37">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-536" y="801" />
+              <mxPoint x="-667" y="801" />
+              <mxPoint x="-667" y="487" />
+              <mxPoint x="-680" y="487" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-75" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-74" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-37">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-326" y="793" />
+              <mxPoint x="-653" y="793" />
+              <mxPoint x="-653" y="473" />
+              <mxPoint x="-680" y="473" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-77" edge="1" parent="1" source="rGUpw33DmbR5lrt9bcxO-74" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="rGUpw33DmbR5lrt9bcxO-80">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-326" y="960" />
+              <mxPoint x="-340" y="960" />
+            </Array>
+            <mxPoint x="-410" y="1020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#B09500;strokeWidth=1;fontSize=13;fontColor=#000000;fillColor=#e3c800;" value="Agent+ code: Parse the email. If unambiguos procced. If not raise to IT manager" vertex="1">
+          <mxGeometry height="70" width="173" x="-413" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="rGUpw33DmbR5lrt9bcxO-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#B09500;strokeWidth=1;fontSize=13;fontColor=#000000;fillColor=#e3c800;" value="Communicate onboarding complete to stakeholders" vertex="1">
+          <mxGeometry height="70" width="173" x="-503" y="1030" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
